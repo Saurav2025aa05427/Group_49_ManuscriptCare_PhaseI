@@ -1,0 +1,19 @@
+digraph C {
+  rankdir=LR;
+  graph [pad=0.2, nodesep=0.45, ranksep=0.8];
+  node [shape=box, style="rounded", fontname="Arial"];
+  user [label="User / Conservator"];
+  ui [label="Browser Chat UI"];
+  api [label="FastAPI\nRequest Validation"];
+  conv [label="Conversation Engine\nIntent + Entity + Context"];
+  nlu [label="TF-IDF + Logistic Regression\nIntent Classifier"];
+  rules [label="Repository / Workflow\nDeterministic State Rules"];
+  db [label="SQLite\n5 persistence tables"];
+  resp [label="Response Mapping\nActual outcome status"];
+  user -> ui -> api -> conv;
+  conv -> nlu;
+  conv -> rules;
+  rules -> db;
+  db -> rules;
+  rules -> resp -> api -> ui -> user;
+}

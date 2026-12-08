@@ -1,0 +1,5 @@
+digraph S {
+  rankdir=LR; node [shape=box, style=rounded, fontname="Arial"];
+  a [label="REGISTERED"]; b [label="CONDITION_ASSESSED"]; c [label="TREATMENT_PLANNED"]; d [label="TREATMENT_APPROVED"]; e [label="TREATMENT_IN_PROGRESS"]; f [label="TREATMENT_COMPLETED"];
+  a -> b -> c -> d -> e -> f;
+}

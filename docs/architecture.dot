@@ -1,0 +1,10 @@
+digraph G {
+  rankdir=LR; graph [pad=0.2, nodesep=0.4, ranksep=0.7]; node [shape=box, style=rounded, fontname="Arial"];
+  user [label="User / Conservator"];
+  ui [label="FastAPI + Browser Chat UI"];
+  nlu [label="Conversation Engine\nIntent + Entity + Context"];
+  rules [label="Workflow / Business Rules\nState Machine"];
+  db [label="SQLite\nManuscripts / Assessments / Plans / Steps / Sessions"];
+  resp [label="Response Generator\nActual outcome only"];
+  user -> ui -> nlu -> rules -> db -> resp -> user;
+}

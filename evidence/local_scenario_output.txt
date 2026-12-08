@@ -1,0 +1,422 @@
+[
+  {
+    "session_id": "evidence-session",
+    "intent": "register_manuscript",
+    "manuscript_id": "RM-900",
+    "response": "RM-900 has been registered. The current workflow status is REGISTERED.",
+    "action_status": "SUCCESS",
+    "current_state": "REGISTERED",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "REGISTERED",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.834901+00:00",
+      "latest_assessment": null,
+      "treatment_plan": null,
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "PENDING",
+          "completed_at": null
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "evidence-session",
+    "intent": "record_condition",
+    "manuscript_id": "RM-900",
+    "response": "Condition assessment recorded for RM-900. The workflow is now CONDITION_ASSESSED.",
+    "action_status": "SUCCESS",
+    "current_state": "CONDITION_ASSESSED",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "CONDITION_ASSESSED",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.844129+00:00",
+      "latest_assessment": {
+        "assessment_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "foxing and a torn folio",
+        "severity": "moderate",
+        "assessed_by": "Synthetic Conservator",
+        "assessed_at": "2026-12-08T16:27:06.844129+00:00"
+      },
+      "treatment_plan": null,
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.844129+00:00"
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "PENDING",
+          "completed_at": null
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "evidence-session",
+    "intent": "get_status",
+    "manuscript_id": "RM-900",
+    "response": "RM-900 is currently CONDITION_ASSESSED. Next required step: Treatment Planning.",
+    "action_status": "SUCCESS",
+    "current_state": "CONDITION_ASSESSED",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "CONDITION_ASSESSED",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.844129+00:00",
+      "latest_assessment": {
+        "assessment_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "foxing and a torn folio",
+        "severity": "moderate",
+        "assessed_by": "Synthetic Conservator",
+        "assessed_at": "2026-12-08T16:27:06.844129+00:00"
+      },
+      "treatment_plan": null,
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.844129+00:00"
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "PENDING",
+          "completed_at": null
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "evidence-session",
+    "intent": "create_treatment_plan",
+    "manuscript_id": "RM-900",
+    "response": "Treatment plan created for RM-900. It is pending approval.",
+    "action_status": "PENDING_APPROVAL",
+    "current_state": "TREATMENT_PLANNED",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "TREATMENT_PLANNED",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.854626+00:00",
+      "latest_assessment": {
+        "assessment_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "foxing and a torn folio",
+        "severity": "moderate",
+        "assessed_by": "Synthetic Conservator",
+        "assessed_at": "2026-12-08T16:27:06.844129+00:00"
+      },
+      "treatment_plan": {
+        "plan_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "Standard conservation treatment based on the recorded condition assessment.",
+        "approved": 0,
+        "created_at": "2026-12-08T16:27:06.854626+00:00",
+        "approved_at": null
+      },
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.844129+00:00"
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.854626+00:00"
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "PENDING",
+          "completed_at": null
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "evidence-session",
+    "intent": "approve_treatment",
+    "manuscript_id": "RM-900",
+    "response": "Treatment for RM-900 is now approved. The next step is to start treatment.",
+    "action_status": "SUCCESS",
+    "current_state": "TREATMENT_APPROVED",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "TREATMENT_APPROVED",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.863039+00:00",
+      "latest_assessment": {
+        "assessment_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "foxing and a torn folio",
+        "severity": "moderate",
+        "assessed_by": "Synthetic Conservator",
+        "assessed_at": "2026-12-08T16:27:06.844129+00:00"
+      },
+      "treatment_plan": {
+        "plan_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "Standard conservation treatment based on the recorded condition assessment.",
+        "approved": 1,
+        "created_at": "2026-12-08T16:27:06.854626+00:00",
+        "approved_at": "2026-12-08T16:27:06.863039+00:00"
+      },
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.844129+00:00"
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.854626+00:00"
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.863039+00:00"
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "PENDING",
+          "completed_at": null
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "PENDING",
+          "completed_at": null
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "evidence-session",
+    "intent": "start_treatment",
+    "manuscript_id": "RM-900",
+    "response": "Treatment for RM-900 has started successfully. This is a recorded backend action.",
+    "action_status": "SUCCESS",
+    "current_state": "TREATMENT_IN_PROGRESS",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "TREATMENT_IN_PROGRESS",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.868021+00:00",
+      "latest_assessment": {
+        "assessment_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "foxing and a torn folio",
+        "severity": "moderate",
+        "assessed_by": "Synthetic Conservator",
+        "assessed_at": "2026-12-08T16:27:06.844129+00:00"
+      },
+      "treatment_plan": {
+        "plan_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "Standard conservation treatment based on the recorded condition assessment.",
+        "approved": 1,
+        "created_at": "2026-12-08T16:27:06.854626+00:00",
+        "approved_at": "2026-12-08T16:27:06.863039+00:00"
+      },
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.844129+00:00"
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.854626+00:00"
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.863039+00:00"
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.868021+00:00"
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "PENDING",
+          "completed_at": null
+        }
+      ]
+    }
+  },
+  {
+    "session_id": "evidence-session",
+    "intent": "complete_treatment",
+    "manuscript_id": "RM-900",
+    "response": "Treatment for RM-900 has been marked COMPLETED successfully.",
+    "action_status": "SUCCESS",
+    "current_state": "TREATMENT_COMPLETED",
+    "data": {
+      "manuscript_id": "RM-900",
+      "title": "Untitled Rare Manuscript",
+      "collection": "Synthetic Collection",
+      "status": "TREATMENT_COMPLETED",
+      "created_at": "2026-12-08T16:27:06.834901+00:00",
+      "updated_at": "2026-12-08T16:27:06.891604+00:00",
+      "latest_assessment": {
+        "assessment_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "foxing and a torn folio",
+        "severity": "moderate",
+        "assessed_by": "Synthetic Conservator",
+        "assessed_at": "2026-12-08T16:27:06.844129+00:00"
+      },
+      "treatment_plan": {
+        "plan_id": 1,
+        "manuscript_id": "RM-900",
+        "description": "Standard conservation treatment based on the recorded condition assessment.",
+        "approved": 1,
+        "created_at": "2026-12-08T16:27:06.854626+00:00",
+        "approved_at": "2026-12-08T16:27:06.863039+00:00"
+      },
+      "steps": [
+        {
+          "step_order": 1,
+          "step_name": "CONDITION_ASSESSMENT",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.844129+00:00"
+        },
+        {
+          "step_order": 2,
+          "step_name": "TREATMENT_PLANNING",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.854626+00:00"
+        },
+        {
+          "step_order": 3,
+          "step_name": "TREATMENT_APPROVAL",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.863039+00:00"
+        },
+        {
+          "step_order": 4,
+          "step_name": "TREATMENT_IN_PROGRESS",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.868021+00:00"
+        },
+        {
+          "step_order": 5,
+          "step_name": "TREATMENT_COMPLETED",
+          "status": "COMPLETED",
+          "completed_at": "2026-12-08T16:27:06.891604+00:00"
+        }
+      ]
+    }
+  }
+]

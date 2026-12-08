@@ -1,0 +1,158 @@
+text,intent
+register a new manuscript,register_manuscript
+add manuscript RM104,register_manuscript
+create a manuscript record for RM104,register_manuscript
+register RM-205 in the collection,register_manuscript
+I want to add a rare manuscript,register_manuscript
+record a manuscript called RM301,register_manuscript
+add RM410 to the system,register_manuscript
+create a record for RM512,register_manuscript
+record the condition of RM104,record_condition
+RM104 has moderate foxing,record_condition
+record severe foxing for RM104,record_condition
+RM104 has a torn folio,record_condition
+the manuscript has water staining,record_condition
+update the assessment for RM205,record_condition
+add condition assessment for RM301,record_condition
+record moderate damage on RM410,record_condition
+what is the status of RM104,get_status
+show me RM104 status,get_status
+where does RM104 stand,get_status
+how is manuscript RM205 doing,get_status
+check the current state of RM301,get_status
+give me the status of RM410,get_status
+what is happening with RM512,get_status
+show current workflow for RM104,get_status
+create a treatment plan for RM104,create_treatment_plan
+plan treatment for RM104,create_treatment_plan
+prepare a treatment plan for RM205,create_treatment_plan
+add treatment plan to RM301,create_treatment_plan
+propose treatment for RM410,create_treatment_plan
+set up treatment steps for RM512,create_treatment_plan
+I want to plan conservation treatment,create_treatment_plan
+make a treatment plan,create_treatment_plan
+approve treatment for RM104,approve_treatment
+I approve the treatment plan for RM104,approve_treatment
+mark RM205 treatment approved,approve_treatment
+authorize treatment for RM301,approve_treatment
+the treatment plan for RM410 is approved,approve_treatment
+approve the conservation work,approve_treatment
+can treatment for RM512 be approved,approve_treatment
+start treatment for RM104,start_treatment
+begin treatment on RM104,start_treatment
+start the conservation treatment,start_treatment
+can I start treatment for RM205,start_treatment
+move RM301 into treatment,start_treatment
+begin the approved treatment,start_treatment
+commence treatment for RM410,start_treatment
+start work on RM512,start_treatment
+complete treatment for RM104,complete_treatment
+mark RM104 treatment complete,complete_treatment
+finish the treatment for RM205,complete_treatment
+close treatment for RM301,complete_treatment
+has treatment been completed,complete_treatment
+finish conservation work,complete_treatment
+complete the current treatment,complete_treatment
+mark the work as done,next_step
+what is the next treatment step for RM104,next_step
+what should I do next,next_step
+what comes next for this manuscript,next_step
+tell me the next required step,next_step
+what is the next stage,next_step
+what do I need to do now,next_step
+next step for RM205,next_step
+help,help
+what can you do,help
+show available commands,help
+how can you help me,help
+what operations are supported,help
+please register manuscript RM602,register_manuscript
+add rare manuscript RM603,register_manuscript
+create record RM604,register_manuscript
+log manuscript RM605,register_manuscript
+put RM606 into the collection,register_manuscript
+create a new record for RM607,register_manuscript
+register the artifact RM608,register_manuscript
+add RM609 to the catalogue,register_manuscript
+open a manuscript record for RM610,register_manuscript
+I need to register RM611,register_manuscript
+log moderate foxing on RM612,record_condition
+capture a torn folio for RM613,record_condition
+record water staining for RM614,record_condition
+enter the condition of RM615,record_condition
+note severe damage on RM616,record_condition
+add an assessment saying RM617 has foxing,record_condition
+record that RM618 has a torn page,record_condition
+document condition findings for RM619,record_condition
+log mild foxing for RM620,record_condition
+capture the assessment for RM621,record_condition
+what is happening with RM622,get_status
+check RM623,get_status
+give me the workflow status for RM624,get_status
+where is RM625 in the process,get_status
+is RM626 still awaiting approval,get_status
+tell me the current status of RM627,get_status
+look up RM628 status,get_status
+show workflow state for RM629,get_status
+how far along is RM630,get_status
+status of the current manuscript,get_status
+prepare a conservation plan for RM631,create_treatment_plan
+draft treatment for RM632,create_treatment_plan
+design a treatment plan for RM633,create_treatment_plan
+create conservation steps for RM634,create_treatment_plan
+plan the work for RM635,create_treatment_plan
+set a treatment plan for RM636,create_treatment_plan
+propose a conservation treatment for RM637,create_treatment_plan
+build treatment steps for RM638,create_treatment_plan
+what treatment plan should we create for RM639,create_treatment_plan
+record a treatment plan for RM640,create_treatment_plan
+authorize the treatment for RM641,approve_treatment
+give approval for RM642,approve_treatment
+sign off the treatment plan for RM643,approve_treatment
+approve conservation work for RM644,approve_treatment
+confirm approval for RM645,approve_treatment
+can I authorize treatment for RM646,approve_treatment
+accept the treatment plan for RM647,approve_treatment
+sign off on RM648 treatment,approve_treatment
+mark RM649 as approved,approve_treatment
+approve the planned treatment,approve_treatment
+begin conservation work on RM650,start_treatment
+initiate treatment for RM651,start_treatment
+commence the treatment on RM652,start_treatment
+move RM653 to treatment in progress,start_treatment
+start the approved work for RM654,start_treatment
+launch treatment for RM655,start_treatment
+begin the approved conservation treatment for RM656,start_treatment
+start working on RM657,start_treatment
+put RM658 into treatment,start_treatment
+initiate the approved treatment,start_treatment
+finish conservation work for RM659,complete_treatment
+close the treatment for RM660,complete_treatment
+mark RM661 treatment as complete,complete_treatment
+finalize treatment for RM662,complete_treatment
+complete the conservation work on RM663,complete_treatment
+finish work on RM664,complete_treatment
+set RM665 to completed,complete_treatment
+close out treatment for RM666,complete_treatment
+mark the treatment finished for RM667,complete_treatment
+complete the current conservation treatment,complete_treatment
+what should happen next for RM668,next_step
+tell me the next stage for RM669,next_step
+which step comes next for RM670,next_step
+what is required next for RM671,next_step
+show the next action for RM672,next_step
+what step is pending for RM673,next_step
+what should I do next for RM674,next_step
+which treatment stage is next,next_step
+what remains to be done for RM675,next_step
+what is the next workflow action,next_step
+give me help,help
+show me what I can ask,help
+list supported operations,help
+what commands are available,help
+explain what this assistant does,help
+how do I use this system,help
+what can this assistant do,help
+show me the available actions,help
+help me use the tracker,help
+what requests can I make,help

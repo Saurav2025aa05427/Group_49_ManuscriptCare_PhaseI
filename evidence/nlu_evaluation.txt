@@ -1,0 +1,20 @@
+Dataset size: 157
+Train size: 117
+Test size: 40
+Intent accuracy: 0.900
+                       precision    recall  f1-score   support
+
+    approve_treatment      1.000     0.750     0.857         4
+   complete_treatment      1.000     1.000     1.000         4
+create_treatment_plan      0.667     1.000     0.800         4
+           get_status      1.000     0.750     0.857         4
+                 help      1.000     1.000     1.000         4
+            next_step      1.000     1.000     1.000         5
+     record_condition      1.000     1.000     1.000         5
+  register_manuscript      0.833     1.000     0.909         5
+      start_treatment      0.750     0.600     0.667         5
+
+             accuracy                          0.900        40
+            macro avg      0.917     0.900     0.899        40
+         weighted avg      0.915     0.900     0.898        40
+
