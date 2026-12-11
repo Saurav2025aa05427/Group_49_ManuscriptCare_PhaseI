@@ -33,17 +33,23 @@ class ConversationEngine:
 
         # High-signal phrase rules are applied before generic condition rules.
         # This reduces intent collisions for workflow commands.
-        if any(
-            phrase in t
-            for phrase in (
-                "what is the status",
-                "show me",
-                "where does",
-                "current state",
-                "how is",
-                "check status",
+        if (
+            t in {"status", "state", "current status", "current state"}
+            or (
+                any(
+                    phrase in t
+                    for phrase in (
+                        "what is the status",
+                        "show me",
+                        "where does",
+                        "current state",
+                        "how is",
+                        "check status",
+                    )
+                )
+                and any(word in t for word in ("status", "state", "where", "how"))
             )
-        ) and any(word in t for word in ("status", "state", "where", "how")):
+        ):
             intent = "get_status"
 
         if "next" in t and any(word in t for word in ("step", "stage")):
@@ -94,7 +100,16 @@ class ConversationEngine:
 
         # Do not let "approve the treatment plan" be overwritten by the
         # create-plan rule.
-        create_terms = ("create", "make", "prepare", "plan", "set up", "propose", "draft", "design")
+        create_terms = (
+            "create",
+            "make",
+            "prepare",
+            "plan",
+            "set up",
+            "propose",
+            "draft",
+            "design",
+        )
         approval_terms = (
             "approve",
             "approved",

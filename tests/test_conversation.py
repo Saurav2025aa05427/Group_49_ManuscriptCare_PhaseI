@@ -173,12 +173,15 @@ def test_approve_without_plan_is_rejected(tmp_path, monkeypatch):
 
 def test_help_is_safe_and_descriptive(tmp_path, monkeypatch):
     from src.app import config, db
+
     test_db = tmp_path / "help.db"
     monkeypatch.setattr(config, "DB_PATH", test_db)
     monkeypatch.setattr(db, "DB_PATH", test_db)
     init_db()
+
     engine = ConversationEngine()
     r = engine.handle("s10", "help")
+
     assert r["action_status"] == "SUCCESS"
     assert "register" in r["response"].lower()
     assert "treatment" in r["response"].lower()
@@ -186,26 +189,59 @@ def test_help_is_safe_and_descriptive(tmp_path, monkeypatch):
 
 def test_next_step_progresses_with_conversation_context(tmp_path, monkeypatch):
     from src.app import config, db
+
     test_db = tmp_path / "next.db"
     monkeypatch.setattr(config, "DB_PATH", test_db)
     monkeypatch.setattr(db, "DB_PATH", test_db)
     init_db()
+
     engine = ConversationEngine()
     engine.handle("s11", "Register RM307")
+
     r = engine.handle("s11", "What should I do next?")
+
     assert r["action_status"] == "SUCCESS"
     assert "condition assessment" in r["response"].lower()
 
 
 def test_duplicate_registration_does_not_create_second_record(tmp_path, monkeypatch):
     from src.app import config, db, repository
+
     test_db = tmp_path / "duplicate.db"
     monkeypatch.setattr(config, "DB_PATH", test_db)
     monkeypatch.setattr(db, "DB_PATH", test_db)
     init_db()
+
     engine = ConversationEngine()
+
     first = engine.handle("s12", "Register RM308")
     second = engine.handle("s12", "Register RM308")
+
     assert first["action_status"] == "SUCCESS"
     assert second["action_status"] == "NO_CHANGE"
     assert repository.get_manuscript("RM308")["status"] == "REGISTERED"
+
+
+def test_bare_status_uses_conversation_context(tmp_path, monkeypatch):
+    from src.app import config, db
+
+    test_db = tmp_path / "bare_status.db"
+    monkeypatch.setattr(config, "DB_PATH", test_db)
+    monkeypatch.setattr(db, "DB_PATH", test_db)
+    init_db()
+
+    engine = ConversationEngine()
+    session_id = "saurav-status-context"
+
+    engine.handle(session_id, "Register RM9001")
+    engine.handle(
+        session_id,
+        "RM9001 has moderate foxing and some loose pages."
+    )
+
+    result = engine.handle(session_id, "status")
+
+    assert result["intent"] == "get_status"
+    assert result["manuscript_id"] == "RM-9001"
+    assert result["current_state"] == "CONDITION_ASSESSED"
+    assert "RM-9001" in result["response"]
